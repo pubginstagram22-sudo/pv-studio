@@ -1,0 +1,46 @@
+PV AI CHARACTER STUDIO — install as an app
+==========================================
+
+This folder is a complete installable app (a PWA). It installs on your
+phone with its own icon, runs fullscreen, and works offline after the
+first open. Pick ONE of the two methods below.
+
+------------------------------------------------------------
+METHOD A — Install on your phone (fastest, ~2 minutes)
+------------------------------------------------------------
+PWAs must be opened from a web link (not a local file) to install
+properly. Use a free host — no account, no payment:
+
+1. On a computer or phone browser, go to:  https://app.netlify.com/drop
+2. Drag this whole "pv-studio-app" folder onto that page
+   (or zip it and drop the zip). Wait a few seconds.
+3. It gives you a link like  https://your-name.netlify.app
+4. Open that link in Chrome on your Android phone.
+5. Tap the ⋮ menu (top right) -> "Add to Home screen" / "Install app".
+6. Done — open it from your home screen like any app.
+
+(Other free hosts that work the same way: vercel.com, GitHub Pages,
+ Cloudflare Pages.)
+
+------------------------------------------------------------
+METHOD B — Make a real .apk file (for sideloading / Play Store)
+------------------------------------------------------------
+After you have a hosted link from Method A:
+
+1. Go to  https://www.pwabuilder.com
+2. Paste your https://your-name.netlify.app link.
+3. Click Android -> Generate Package.
+4. Download the .apk (and .aab if you want to publish to Play Store).
+5. Transfer the .apk to your phone and tap it to install
+   (enable "Install unknown apps" for your browser/files app once).
+
+------------------------------------------------------------
+Files in this folder
+------------------------------------------------------------
+index.html             the app
+manifest.webmanifest   app name, icons, colours
+sw.js                  offline support
+icon-192/512/maskable  app icons
+
+Note: fonts load from the internet the first time, then cache for
+offline use. Your photos never leave your device.
